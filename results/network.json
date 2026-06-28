@@ -1,0 +1,10 @@
+{
+  "iterations": 10000,
+  "label": "network",
+  "max_ns": 737209,
+  "mean_ns": 57750,
+  "min_ns": 33333,
+  "p50_ns": 50333,
+  "p95_ns": 87750,
+  "p99_ns": 161416
+}

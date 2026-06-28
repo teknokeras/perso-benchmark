@@ -1,0 +1,14 @@
+[package]
+name = "network-bench"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "network-bench"
+path = "src/main.rs"
+
+[dependencies]
+reqwest    = { workspace = true }
+serde_json = { workspace = true }
+anyhow     = { workspace = true }
+clap       = { workspace = true }

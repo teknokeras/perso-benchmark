@@ -1,0 +1,16 @@
+[package]
+name = "in-process-bench"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "in-process-bench"
+path = "src/main.rs"
+
+[dependencies]
+wasmtime   = { workspace = true }
+serde_json = { workspace = true }
+anyhow     = { workspace = true }
+clap       = { workspace = true }
+indexmap   = { workspace = true }
+uuid       = { workspace = true }

@@ -1,0 +1,19 @@
+[package]
+name = "pdp-server"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "pdp-server"
+path = "src/main.rs"
+
+[dependencies]
+wasmtime   = { workspace = true }
+axum       = { workspace = true }
+tokio      = { workspace = true }
+serde      = { workspace = true }
+serde_json = { workspace = true }
+anyhow     = { workspace = true }
+clap       = { workspace = true }
+indexmap   = { workspace = true }
+uuid       = { workspace = true }
